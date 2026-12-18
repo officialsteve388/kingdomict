@@ -1180,6 +1180,119 @@ a {
     }
 }
 
+/* Homepage dimensional polish */
+.home-page .site-header {
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.12);
+}
+
+.home-page .hero-section {
+    background:
+        radial-gradient(circle at 79% 46%, rgba(98, 214, 209, 0.18), transparent 24%),
+        radial-gradient(circle at 84% 18%, rgba(215, 237, 109, 0.08), transparent 22%),
+        linear-gradient(128deg, #06131d 0%, #0a1e2a 58%, #07151f 100%);
+}
+
+.home-page .hero-section::before {
+    position: absolute;
+    top: 18%;
+    left: -180px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(98, 214, 209, 0.08);
+    border-radius: 50%;
+    content: "";
+    box-shadow:
+        0 0 0 55px rgba(98, 214, 209, 0.025),
+        0 0 0 110px rgba(98, 214, 209, 0.015);
+    pointer-events: none;
+}
+
+.home-page .hero-content h1 {
+    text-wrap: balance;
+    text-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.home-page .hero-section .btn-primary {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+        0 14px 34px rgba(215, 237, 109, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.home-page .hero-section .btn-secondary {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.hero-stat-strip {
+    display: grid;
+    width: min(440px, 100%);
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 28px;
+    border-top: 1px solid rgba(220, 232, 223, 0.13);
+}
+
+.hero-stat-strip div {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 14px 0 0;
+}
+
+.hero-stat-strip div + div {
+    padding-left: 14px;
+    border-left: 1px solid rgba(220, 232, 223, 0.13);
+}
+
+.hero-stat-strip strong {
+    color: var(--home-lime);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.hero-stat-strip span {
+    margin-top: 6px;
+    color: #aababa;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.home-page .hero-visual {
+    transform: translateZ(0);
+}
+
+.home-page .scene-fallback,
+.home-page #heroCanvas {
+    filter: saturate(0.92) contrast(1.05);
+}
+
+@media (max-width: 950px) {
+    .home-page .hero-section {
+        min-height: auto;
+    }
+
+    .hero-stat-strip {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-stat-strip {
+        margin-top: 18px;
+    }
+
+    .hero-stat-strip strong {
+        font-size: 17px;
+    }
+
+    .hero-stat-strip span {
+        font-size: 8px;
+        line-height: 1.25;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .learning-card,
     .learning-link span {
@@ -3502,6 +3615,390 @@ a {
 }
 
 
+/* =================================
+   PHOTO-LED HOMEPAGE REDESIGN
+================================= */
+
+.home-page .hero-section {
+    background:
+        linear-gradient(135deg, rgba(5, 29, 73, 0.97), rgba(7, 55, 121, 0.88)),
+        radial-gradient(circle at 85% 20%, rgba(255, 214, 0, 0.18), transparent 28%);
+}
+
+.home-page .hero-tag {
+    color: #d8e8ff;
+}
+
+.home-page .hero-tag strong {
+    color: #ffffff;
+}
+
+.home-page .hero-tag small {
+    color: #8bd2ff;
+}
+
+.home-page .hero-content h1.hero-brand-name {
+    color: #ffffff;
+    text-shadow: 0 14px 45px rgba(0, 0, 0, 0.18);
+}
+
+.home-page .hero-content h1.hero-brand-name span {
+    color: #ffd600;
+}
+
+.home-page .hero-manifesto {
+    color: #8fd6ff;
+}
+
+.home-page .hero-description {
+    color: #c7d9ed;
+}
+
+.home-page #heroCanvas,
+.home-page .scene-orbit {
+    display: none;
+}
+
+.home-page .hero-visual {
+    height: 610px;
+    min-height: 610px;
+}
+
+.hero-photo-frame {
+    position: absolute;
+    z-index: 2;
+    top: 9%;
+    right: 5%;
+    width: 76%;
+    height: 78%;
+    overflow: hidden;
+    border: 8px solid rgba(255, 255, 255, 0.96);
+    border-radius: 8px;
+    background: #08245f;
+    box-shadow: 0 38px 80px rgba(0, 13, 44, 0.48);
+    transform: rotate(2deg);
+}
+
+.hero-photo-main {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.hero-photo-tag {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 15px;
+    border-left: 4px solid #ffd600;
+    background: rgba(5, 31, 78, 0.92);
+    color: #ffffff;
+}
+
+.hero-photo-tag span {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.hero-photo-tag strong {
+    color: #8fd6ff;
+    font-size: 11px;
+}
+
+.hero-photo-card {
+    position: absolute;
+    z-index: 4;
+    width: 225px;
+    overflow: hidden;
+    margin: 0;
+    border: 5px solid #ffffff;
+    border-radius: 6px;
+    background: #ffffff;
+    box-shadow: 0 22px 45px rgba(0, 13, 44, 0.38);
+}
+
+.hero-photo-card img {
+    width: 100%;
+    height: 145px;
+    display: block;
+    object-fit: cover;
+}
+
+.hero-photo-card-top {
+    top: 2%;
+    left: 0;
+    transform: rotate(-4deg);
+}
+
+.hero-photo-card-bottom {
+    right: 0;
+    bottom: 3%;
+    transform: rotate(3deg);
+}
+
+.hero-photo-card-bottom figcaption {
+    display: flex;
+    flex-direction: column;
+    padding: 9px 10px 10px;
+    color: #08245f;
+}
+
+.hero-photo-card-bottom figcaption strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+}
+
+.hero-photo-card-bottom figcaption span {
+    color: #64748b;
+    font-size: 10px;
+}
+
+.hero-photo-stat {
+    position: absolute;
+    z-index: 5;
+    left: 2%;
+    bottom: 9%;
+    width: 112px;
+    aspect-ratio: 1;
+    display: grid;
+    place-content: center;
+    border: 6px solid #ffffff;
+    border-radius: 50%;
+    background: #ffd600;
+    color: #08245f;
+    text-align: center;
+    box-shadow: 0 18px 38px rgba(0, 13, 44, 0.38);
+}
+
+.hero-photo-stat strong,
+.hero-photo-stat span {
+    display: block;
+}
+
+.hero-photo-stat strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+    line-height: 1;
+}
+
+.hero-photo-stat span {
+    margin-top: 4px;
+    font-size: 9px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.campus-mosaic-section {
+    padding: 95px 0;
+    background: #f4f8fc;
+}
+
+.campus-mosaic-heading {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: end;
+    gap: 50px;
+    margin-bottom: 38px;
+}
+
+.campus-mosaic-heading h2 {
+    max-width: 720px;
+    margin-top: 12px;
+    color: #08245f;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(34px, 4vw, 52px);
+    line-height: 1.08;
+}
+
+.campus-mosaic-heading p {
+    max-width: 420px;
+    justify-self: end;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.campus-mosaic-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr 0.65fr;
+    grid-template-rows: 230px 230px;
+    gap: 14px;
+}
+
+.campus-mosaic-grid figure {
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+    border-radius: 7px;
+    background: #08245f;
+}
+
+.campus-mosaic-grid figure img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.campus-mosaic-grid figure:hover img {
+    transform: scale(1.035);
+}
+
+.campus-mosaic-feature {
+    grid-row: 1 / 3;
+}
+
+.campus-mosaic-wide {
+    grid-column: 2 / 4;
+}
+
+.campus-mosaic-grid figcaption {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.campus-mosaic-feature figcaption,
+.campus-mosaic-wide figcaption {
+    padding: 12px 14px;
+    background: rgba(6, 53, 141, 0.92);
+    text-shadow: none;
+}
+
+.campus-mosaic-feature figcaption span,
+.campus-mosaic-wide figcaption span {
+    color: #ffd600;
+}
+
+@media (max-width: 950px) {
+    .home-page .hero-visual {
+        height: 520px;
+        min-height: 520px;
+    }
+
+    .hero-photo-card {
+        width: 180px;
+    }
+
+    .hero-photo-card img {
+        height: 115px;
+    }
+
+    .campus-mosaic-heading {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .campus-mosaic-heading p {
+        justify-self: start;
+    }
+
+    .campus-mosaic-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 280px 210px 210px;
+    }
+
+    .campus-mosaic-feature {
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .campus-mosaic-wide {
+        grid-column: 1 / 3;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-page .hero-visual {
+        height: 430px;
+        min-height: 430px;
+        margin-top: 15px;
+    }
+
+    .hero-photo-frame {
+        top: 8%;
+        right: 2%;
+        width: 88%;
+        height: 76%;
+        border-width: 5px;
+    }
+
+    .hero-photo-tag {
+        right: 8px;
+        bottom: 8px;
+        left: 8px;
+        padding: 9px 10px;
+    }
+
+    .hero-photo-tag strong {
+        display: none;
+    }
+
+    .hero-photo-card {
+        width: 150px;
+    }
+
+    .hero-photo-card img {
+        height: 92px;
+    }
+
+    .hero-photo-card-top {
+        top: 0;
+        left: -2%;
+    }
+
+    .hero-photo-card-bottom {
+        bottom: 0;
+    }
+
+    .hero-photo-stat {
+        left: 0;
+        bottom: 4%;
+        width: 90px;
+        border-width: 4px;
+    }
+
+    .campus-mosaic-section {
+        padding: 70px 0;
+    }
+
+    .campus-mosaic-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: 250px 190px 190px 210px;
+    }
+
+    .campus-mosaic-feature,
+    .campus-mosaic-wide {
+        grid-column: 1;
+    }
+
+    .campus-mosaic-feature {
+        grid-row: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .campus-mosaic-grid figure img {
+        transition: none;
+    }
+}
+
+
 
 /* ==========================================
    ABOUT KICT PAGE
@@ -4036,6 +4533,7 @@ a {
 .founder-hero-content h1 span {
     display: block;
     color: #087bdc;
+    font-size: 25px;
 }
 
 .founder-hero-content p {
