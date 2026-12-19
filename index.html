@@ -13,6 +13,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kict-premium-home.css">
+    <link rel="stylesheet" href="css/kict-premium-v3.css">
+    <link rel="preload" as="image" href="assets/kict-premium-hero.png">
 
 </head>
 <body class="home-page">
@@ -60,78 +63,46 @@
     <!-- Main Content -->
     <main>
        
-        <section class="hero-section">
-            <div class="hero-grid" aria-hidden="true"></div>
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="hero-tag">
-                        <span aria-hidden="true"></span>
-                        <strong>PRACTICAL ICT TRAINING</strong>
-                        <small>KADUNA</small>
-                    </div>
-                    <h1 class="hero-brand-name">KINGDOM ICT <span>TRAINING CENTER</span></h1>
-                    <p class="hero-manifesto">Impacting Lives Through Quality Tech Education.</p>
-                    <p class="hero-description">
-                        Build practical technology skills, bring your ideas to life,
-                        and get ready for the opportunities ahead. At KICT, you learn
-                        by doing.
-                    </p>
-
-                    <div class="hero-buttons">
-                        <a href="courses.html" class="btn btn-primary">
-                            Explore courses <span aria-hidden="true">↗</span>
-                        </a>
-                        <a href="admissions.html" class="btn btn-secondary">Apply for admission</a>
-                    </div>
-
-                    <div class="hero-highlights" aria-label="Our approach">
-                        <span><b>01</b> Hands-on learning</span>
-                        <span><b>02</b> Expert instructors</span>
-                        <span><b>03</b> Real projects</span>
-                    </div>
-
-                    <div class="hero-stat-strip" aria-label="KICT at a glance">
-                        <div><strong>10+</strong><span>Training tracks</span></div>
-                        <div><strong>100%</strong><span>Practical learning</span></div>
-                        <div><strong>1</strong><span>Future to build</span></div>
-                    </div>
-                </div>
-
-                <div class="hero-visual" aria-label="Students learning technology at KICT">
-                    <div class="scene-orbit orbit-one"></div>
-                    <div class="scene-orbit orbit-two"></div>
-                    <canvas id="heroCanvas" aria-hidden="true"></canvas>
-                    <img class="scene-fallback" src="assets/kict-hero.webp"
-                        alt="Students participating in practical ICT training">
-                    <div class="scene-label scene-label-top"><span>●</span> LEARNING IN ACTION</div>
-                    <div class="scene-label scene-label-bottom">
-                        <strong>Learn. Practise. Build.</strong>
-                        <span>Skills for what comes next.</span>
-                    </div>
-                    <div class="scene-index">KICT <span>/</span> 01</div>
-                    <div class="scene-float scene-float-top" aria-hidden="true">
-                        <span class="scene-float-icon">✳</span>
-                        <span><b>Learn by doing</b><small>Real skills. Real projects.</small></span>
-                    </div>
-                    <div class="scene-float scene-float-bottom" aria-hidden="true">
-                        <span class="scene-float-pulse"></span>
-                        <span><b>Your next chapter</b><small>Starts with one skill.</small></span>
-                        <span class="scene-float-arrow">↗</span>
-                    </div>
-                </div>
+        <section class="hero-section hero-premium" aria-labelledby="hero-title">
+    <div class="hero-premium-glow" aria-hidden="true"></div>
+    <div class="container hero-container hero-premium-container">
+        <div class="hero-content hero-premium-content">
+            <div class="hero-tag"><span aria-hidden="true"></span><strong>TECHNOLOGY • SKILLS • OPPORTUNITY</strong><small>KADUNA, NIGERIA</small></div>
+            <p class="hero-kicker">THE FUTURE IS BUILT HERE.</p>
+            <h1 id="hero-title" class="hero-brand-name">Kingdom ICT<br><span>Training Center</span></h1>
+            <p class="hero-manifesto">Impacting lives through quality tech education.</p>
+            <p class="hero-description">Develop relevant digital skills through guided instruction, practical projects and a learning experience designed to prepare you for education, employment and enterprise.</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-primary">Explore programmes <span aria-hidden="true">↗</span></a>
+                <a href="admissions.html" class="btn btn-secondary">Start your journey</a>
             </div>
-            <div class="hero-bottomline">
-                <span>YOUR JOURNEY INTO THE WORLD OF TECHNOLOGY</span>
-                <a href="about.html">Discover KICT <span aria-hidden="true">↓</span></a>
+
+        </div>
+
+        <div class="hero-premium-art" aria-label="Students learning technology with an instructor">
+            <div class="hero-photo-wrap">
+                <img src="assets/Lab Instruction.png" alt="African students learning practical technology skills with an instructor" fetchpriority="high">
+                <div class="hero-photo-shade" aria-hidden="true"></div>
+                <div class="hero-photo-caption"><span class="caption-dot"></span><div><strong>Learning in action</strong><small>Confidence through practical experience</small></div></div>
             </div>
-        </section>
+            <div class="hero-side-index" aria-hidden="true"><span>01</span><b> / </b> KICT LEARNING EXPERIENCE</div>
+            <div class="hero-floating-note"><span class="hero-note-icon">✳</span><span><strong>Skills for what’s next</strong><small>Start with one step.</small></span></div>
+            <span class="hero-art-orbit orbit-a" aria-hidden="true"></span>
+            <span class="hero-art-orbit orbit-b" aria-hidden="true"></span>
+        </div>
+    </div>
+    <div class="hero-bottomline hero-premium-bottomline">
+        <span>IMPACTING LIVES THROUGH QUALITY TECH EDUCATION</span>
+        <a href="about.html">Discover the KICT experience <span aria-hidden="true">↓</span></a>
+    </div>
+</section>
 
         <section class="learning-section" aria-labelledby="learning-title">
             <div class="container learning-container">
                 <div class="learning-intro">
                     <span class="section-eyebrow">A BETTER WAY TO LEARN</span>
                     <h2 id="learning-title">Turn curiosity into <span>capability.</span></h2>
-                    <p>Build confidence with practical technology training designed to take you from your first step to your next big idea.</p>
+                    <p>Our approach brings together clear instruction, hands-on practice and purposeful projects—so learning translates into confidence you can apply.</p>
                     <a class="learning-link" href="courses.html">Find your course <span aria-hidden="true">↗</span></a>
                 </div>
                 <div class="learning-cards">
@@ -405,7 +376,7 @@
 
                     <div class="academy-image-frame">
                         <img
-                            src="assets/kict-hero.webp"
+                            src="assets/Kingdom ICT Training Center Showcase.png"
                             alt="Young learners participating in technology training at KICT"
                         >
                     </div>
@@ -592,7 +563,6 @@
 
     <!-- Website JavaScript -->
     <script src="js/script.js"></script>
-    <script type="module" src="js/hero-scene.js"></script>
 
 </body>
 </html>

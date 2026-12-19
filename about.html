@@ -45,6 +45,8 @@
                 <a href="contact.html">Contact</a>
             </nav>
 
+            <button class="menu-toggle" id="aboutMenuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
         </div>
     </header>
 
@@ -70,13 +72,13 @@
 
                 <p>
                     We are a faith-based technology training institute
-                    committed to equipping people with practical digital
-                    skills, godly values and a sense of purpose to make
-                    meaningful impact in the world.
+                    equipping learners with practical digital skills,
+                    sound character and a clear sense of purpose for
+                    meaningful contribution to society.
                 </p>
 
                 <a href="courses.html" class="about-primary-button">
-                    Explore Our Programmes →
+                    Explore our programmes <span aria-hidden="true">↗</span>
                 </a>
 
             </div>
@@ -1021,6 +1023,19 @@
         document.querySelectorAll(".current-year").forEach(element => {
             element.textContent = new Date().getFullYear();
         });
+
+        const aboutMenuToggle = document.querySelector("#aboutMenuToggle");
+        const aboutNavigation = document.querySelector(".about-page .main-navigation");
+
+        if (aboutMenuToggle && aboutNavigation) {
+            aboutMenuToggle.addEventListener("click", function() {
+                const isOpen = aboutNavigation.classList.toggle("show");
+                aboutMenuToggle.classList.toggle("open", isOpen);
+                aboutMenuToggle.setAttribute("aria-expanded", String(isOpen));
+                aboutMenuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+                aboutMenuToggle.textContent = isOpen ? "✕" : "☰";
+            });
+        }
     </script>
 
 </body>

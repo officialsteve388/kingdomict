@@ -1,0 +1,444 @@
+/* ==========================================================
+   KICT HOMEPAGE REDESIGN
+   Add this stylesheet AFTER css/style.css in index.html only.
+   Keeps the existing HTML and page links intact.
+========================================================== */
+
+.home-page {
+    --kict-navy: #071f4b;
+    --kict-blue: #06358d;
+    --kict-cyan: #079de0;
+    --kict-yellow: #ffd600;
+    --kict-ink: #10264a;
+    --kict-muted: #60728e;
+    --kict-pale: #f2f7fd;
+    background: #fff;
+    color: var(--kict-ink);
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* Header */
+.home-page .site-header {
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,.97);
+    border-bottom: 1px solid #e7edf5;
+    box-shadow: 0 5px 24px rgba(7,31,75,.06);
+    backdrop-filter: blur(14px);
+}
+.home-page .header-container {
+    width: min(92%, 1320px);
+    min-height: 86px;
+}
+.home-page .brand img {
+    width: 142px;
+    max-height: 68px;
+    object-fit: contain;
+}
+.home-page .main-navigation {
+    gap: clamp(10px, 1.25vw, 20px);
+}
+.home-page .main-navigation a {
+    color: #344866;
+    font-size: 12px;
+    font-weight: 700;
+    transition: color .2s ease, background .2s ease, transform .2s ease;
+}
+.home-page .main-navigation a:hover,
+.home-page .main-navigation a.active {
+    color: var(--kict-cyan);
+}
+.home-page .main-navigation .header-cta {
+    min-height: 46px;
+    padding: 0 21px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--kict-blue);
+    color: #fff;
+    box-shadow: 0 9px 22px rgba(6,53,141,.2);
+}
+.home-page .main-navigation .header-cta:hover {
+    background: var(--kict-cyan);
+    color: #fff;
+    transform: translateY(-2px);
+}
+.home-page .menu-toggle { color: var(--kict-blue); }
+
+/* Hero: photo-led, high contrast, no abstract 3D clutter */
+.home-page .hero-section {
+    min-height: 690px;
+    min-height: min(790px, calc(100svh - 86px));
+    padding: 70px 0 88px;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(circle at 78% 45%, rgba(7,157,224,.25), transparent 32%),
+        linear-gradient(115deg, #061a40 0%, #082e70 58%, #06418f 100%);
+}
+.home-page .hero-grid {
+    opacity: .22;
+    mask-image: linear-gradient(90deg, transparent, #000 45%, #000);
+}
+.home-page .hero-container {
+    width: min(92%, 1320px);
+    min-height: 540px;
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+    gap: clamp(32px, 5vw, 76px);
+}
+.home-page .hero-content {
+    padding: 28px 0;
+}
+.home-page .hero-tag {
+    margin-bottom: 25px;
+    color: #d9e9ff;
+    font-size: 11px;
+    letter-spacing: 1.7px;
+}
+.home-page .hero-tag > span {
+    background: var(--kict-yellow);
+    box-shadow: 0 0 0 6px rgba(255,214,0,.13);
+}
+.home-page .hero-tag small { color: #70d3ff; font-weight: 800; }
+.home-page .hero-content h1 {
+    max-width: 700px;
+    margin: 0 0 22px;
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(48px, 5.4vw, 76px);
+    font-weight: 700;
+    line-height: .99;
+    letter-spacing: -.055em;
+}
+.home-page .hero-content h1 span {
+    margin-top: 7px;
+    color: #53c9ff;
+}
+.home-page .hero-manifesto {
+    margin: 0 0 13px;
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(18px, 1.8vw, 23px);
+    font-weight: 600;
+    line-height: 1.4;
+}
+.home-page .hero-description {
+    max-width: 510px;
+    margin-bottom: 29px;
+    color: #d2e1f6;
+    font-size: 15px;
+    line-height: 1.85;
+}
+.home-page .hero-buttons { gap: 13px; margin-bottom: 32px; }
+.home-page .hero-section .btn {
+    min-height: 54px;
+    padding: 0 25px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+.home-page .hero-section .btn-primary {
+    background: var(--kict-yellow);
+    color: #10264a;
+    box-shadow: 0 10px 26px rgba(255,214,0,.18);
+}
+.home-page .hero-section .btn-primary:hover { background: #ffe45a; }
+.home-page .hero-section .btn-secondary {
+    border: 1px solid rgba(255,255,255,.55);
+    background: rgba(255,255,255,.08);
+    color: #fff;
+}
+.home-page .hero-section .btn-secondary:hover {
+    border-color: #fff;
+    background: #fff;
+    color: var(--kict-blue);
+}
+.home-page .hero-highlights {
+    gap: 12px 18px;
+    color: #d9e8fa;
+    font-size: 11px;
+}
+.home-page .hero-highlights b { color: var(--kict-yellow); }
+.home-page .hero-stat-strip {
+    width: min(490px,100%);
+    margin-top: 28px;
+    border-top-color: rgba(255,255,255,.2);
+}
+.home-page .hero-stat-strip div { padding-top: 16px; }
+.home-page .hero-stat-strip div + div { border-left-color: rgba(255,255,255,.2); }
+.home-page .hero-stat-strip strong {
+    color: var(--kict-yellow);
+    font-size: 25px;
+}
+.home-page .hero-stat-strip span { color: #c6d8ee; }
+
+/* Use the supplied KICT hero photograph as the main visual.
+   The Three.js canvas and decorative overlays are hidden on the homepage. */
+.home-page .hero-visual {
+    height: clamp(390px, 39vw, 540px);
+    min-height: 390px;
+    perspective: none;
+    filter: none;
+}
+.home-page #heroCanvas,
+.home-page .scene-orbit,
+.home-page .scene-label,
+.home-page .scene-index,
+.home-page .scene-float { display: none !important; }
+.home-page .scene-fallback {
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    max-height: 510px;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+    transform: translate(-50%,-50%);
+    visibility: visible !important;
+    border: 5px solid rgba(255,255,255,.88);
+    border-radius: 26px;
+    box-shadow: 0 28px 75px rgba(0,0,0,.34);
+}
+.home-page .hero-visual::after {
+    content: "PRACTICAL SKILLS. REAL OPPORTUNITIES.";
+    position: absolute;
+    z-index: 4;
+    right: -14px;
+    bottom: 24px;
+    padding: 15px 21px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 12px;
+    background: var(--kict-yellow);
+    color: #12294d;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.2px;
+    box-shadow: 0 14px 32px rgba(0,0,0,.2);
+}
+.home-page .hero-bottomline {
+    width: min(92%,1320px);
+    min-height: 55px;
+    border-top-color: rgba(255,255,255,.18);
+    color: #c4d7ee;
+}
+.home-page .hero-bottomline a { color: var(--kict-yellow); }
+
+/* Learning value proposition */
+.home-page .learning-section {
+    padding: 100px 0;
+    background: #f2f7fd;
+    color: var(--kict-ink);
+}
+.home-page .learning-container {
+    width: min(92%,1320px);
+    grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr);
+    gap: clamp(35px,5vw,75px);
+}
+.home-page .section-eyebrow {
+    color: var(--kict-cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+.home-page .learning-intro h2 {
+    color: var(--kict-navy);
+    font-size: clamp(36px,4vw,54px);
+    line-height: 1.06;
+    letter-spacing: -.05em;
+}
+.home-page .learning-intro h2 span { color: var(--kict-cyan); }
+.home-page .learning-intro p {
+    color: #60728e;
+    font-size: 14px;
+}
+.home-page .learning-link { color: var(--kict-blue); }
+.home-page .learning-link span {
+    background: var(--kict-yellow);
+    color: var(--kict-navy);
+}
+.home-page .learning-cards { gap: 15px; }
+.home-page .learning-card {
+    min-height: 255px;
+    padding: 24px 21px;
+    border: 1px solid #e0e9f4;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 14px 38px rgba(9,35,77,.06);
+}
+.home-page .learning-card-primary {
+    border-color: var(--kict-blue);
+    background: linear-gradient(150deg,#0b4da8,#06358d);
+    color: #fff;
+}
+.home-page .learning-card-primary h3,
+.home-page .learning-card-primary p { color: #fff; }
+.home-page .learning-card-primary .learning-card-number,
+.home-page .learning-card-primary .learning-card-mark { color: var(--kict-yellow); }
+.home-page .learning-card-number { color: var(--kict-cyan); }
+.home-page .learning-card-mark { color: var(--kict-blue); }
+.home-page .learning-card h3 {
+    color: var(--kict-navy);
+    font-size: 16px;
+}
+.home-page .learning-card p { color: #64748b; font-size: 12px; }
+
+/* Programme cards */
+.home-page .programmes-section {
+    padding: 105px 0;
+    background: #fff;
+}
+.home-page .programmes-section > .container { width: min(92%,1320px); }
+.home-page .programmes-heading {
+    align-items: end;
+    gap: 45px;
+    margin-bottom: 48px;
+}
+.home-page .programmes-heading h2 {
+    color: var(--kict-navy);
+    font-family: "Space Grotesk",sans-serif;
+    font-size: clamp(36px,4.5vw,58px);
+    line-height: 1.04;
+    letter-spacing: -.05em;
+}
+.home-page .programmes-heading h2 span { color: var(--kict-cyan); }
+.home-page .programmes-heading > p {
+    max-width: 420px;
+    color: #667892;
+    font-size: 14px;
+    line-height: 1.85;
+}
+.home-page .programmes-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 18px;
+}
+.home-page .programme-card {
+    min-height: 285px;
+    padding: 27px;
+    border: 1px solid #e3ebf5;
+    border-radius: 17px;
+    background: #f9fbfe;
+    box-shadow: 0 8px 25px rgba(9,35,77,.035);
+}
+.home-page .programme-card:hover {
+    border-color: #9bdcff;
+    box-shadow: 0 18px 38px rgba(9,35,77,.1);
+    transform: translateY(-5px);
+}
+.home-page .programme-number { color: var(--kict-cyan); }
+.home-page .programme-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: #e8f5ff;
+    color: var(--kict-blue);
+}
+.home-page .programme-card h3 {
+    color: var(--kict-navy);
+    font-size: 18px;
+}
+.home-page .programme-card p {
+    color: #667892;
+    font-size: 13px;
+}
+.home-page .programme-card a { color: var(--kict-blue); }
+.home-page .programme-card-featured {
+    border-color: var(--kict-blue);
+    background: linear-gradient(145deg,#0b4da8,#062b70);
+}
+.home-page .programme-card-featured h3,
+.home-page .programme-card-featured p { color: #fff; }
+.home-page .programme-card-featured .programme-number,
+.home-page .programme-card-featured .programme-icon { color: var(--kict-yellow); }
+.home-page .programme-card-featured .programme-icon { background: rgba(255,255,255,.12); }
+.home-page .programme-card-featured a { color: var(--kict-yellow); }
+.home-page .programmes-footer {
+    border-top-color: #e2eaf4;
+    color: #65758d;
+}
+.home-page .programmes-footer a { color: var(--kict-blue); }
+
+/* Other homepage sections retain their existing content, with a unified palette */
+.home-page .why-kict-section { background: #f3f8ff; }
+.home-page .why-kict-card {
+    border-radius: 16px;
+    border-color: #e2ebf5;
+    background: #fff;
+}
+.home-page .why-kict-card:hover { background: var(--kict-blue); }
+.home-page .weekend-academy-section {
+    background:
+      radial-gradient(circle at 85% 20%,rgba(7,157,224,.24),transparent 30%),
+      linear-gradient(120deg,#061b4d,#0b3b88);
+}
+.home-page footer { background: #061a40; }
+
+/* Tablet */
+@media (max-width: 1050px) {
+    .home-page .main-navigation { gap: 9px; }
+    .home-page .main-navigation a { font-size: 10px; }
+    .home-page .hero-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+    .home-page .hero-content h1 { font-size: clamp(43px,5.3vw,62px); }
+    .home-page .hero-visual { height: 420px; min-height: 360px; }
+    .home-page .learning-container { grid-template-columns: 1fr; }
+    .home-page .learning-intro { max-width: 650px; }
+    .home-page .programmes-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 950px) {
+    .home-page .header-container { min-height: 75px; }
+    .home-page .main-navigation {
+        top: 75px;
+        background: #fff;
+        border-top: 1px solid #e8eef6;
+    }
+    .home-page .main-navigation a { color: #314866; font-size: 13px; }
+    .home-page .main-navigation .header-cta { color: #fff; }
+    .home-page .hero-section { min-height: auto; padding: 50px 0 75px; }
+    .home-page .hero-container {
+        grid-template-columns: 1fr;
+        min-height: 0;
+        gap: 25px;
+    }
+    .home-page .hero-content { text-align: center; }
+    .home-page .hero-description { margin-left: auto; margin-right: auto; }
+    .home-page .hero-buttons,
+    .home-page .hero-highlights { justify-content: center; }
+    .home-page .hero-stat-strip { margin-left: auto; margin-right: auto; text-align: left; }
+    .home-page .hero-visual { width: min(100%,760px); height: 430px; margin: 0 auto; }
+    .home-page .hero-visual::after { right: 8px; }
+    .home-page .hero-bottomline { position: relative; margin-top: 35px; }
+}
+@media (max-width: 600px) {
+    .home-page .header-container { width: 90%; }
+    .home-page .brand img { width: 120px; }
+    .home-page .hero-section { padding: 32px 0 50px; }
+    .home-page .hero-content { padding: 20px 0 0; }
+    .home-page .hero-tag { justify-content: center; font-size: 9px; }
+    .home-page .hero-content h1 { font-size: clamp(39px,11vw,55px); }
+    .home-page .hero-manifesto { font-size: 18px; }
+    .home-page .hero-description { font-size: 14px; }
+    .home-page .hero-buttons { flex-direction: column; width: min(100%,340px); margin-left: auto; margin-right: auto; }
+    .home-page .hero-visual { width: 100%; height: 285px; min-height: 0; }
+    .home-page .scene-fallback { border-width: 3px; border-radius: 17px; }
+    .home-page .hero-visual::after { right: 4px; bottom: 8px; padding: 11px 13px; font-size: 8px; }
+    .home-page .hero-bottomline { width: 90%; font-size: 8px; }
+    .home-page .learning-section,
+    .home-page .programmes-section { padding: 70px 0; }
+    .home-page .learning-cards { grid-template-columns: 1fr; }
+    .home-page .learning-card { min-height: 190px; }
+    .home-page .programmes-heading { display: block; margin-bottom: 30px; }
+    .home-page .programmes-heading > p { margin-top: 18px; }
+    .home-page .programmes-grid { grid-template-columns: 1fr; }
+    .home-page .programme-card { min-height: 245px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .home-page *,
+    .home-page *::before,
+    .home-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}

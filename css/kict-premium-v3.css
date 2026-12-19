@@ -1,0 +1,484 @@
+/* KICT PREMIUM HOMEPAGE — ART DIRECTION V3
+   Load after style.css and kict-premium-home.css. */
+.home-page .hero-premium {
+  min-height: min(820px, calc(100vh - 86px));
+  padding: 70px 0 26px;
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(18,111,205,.24), transparent 38%),
+    linear-gradient(112deg,#06152f 0%,#08244c 56%,#07376b 100%);
+}
+.home-page .hero-premium::before { opacity:.10; background-size:76px 76px; }
+.home-page .hero-premium::after { right:-280px;bottom:-430px;width:760px;height:760px;border-color:rgba(97,190,255,.2); }
+.home-page .hero-premium-glow { position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,17,39,.16),transparent 62%); }
+.home-page .hero-premium-container { grid-template-columns:minmax(0,.88fr) minmax(470px,1.12fr);gap:clamp(38px,5vw,76px); }
+.home-page .hero-premium-content { max-width:620px;padding:8px 0 28px; }
+.home-page .hero-premium .hero-tag { gap:10px;margin-bottom:25px;font-size:10px;letter-spacing:.16em; }
+.home-page .hero-premium .hero-tag small { margin-left:5px;color:#9abfe6; }
+.home-page .hero-kicker { margin:0 0 14px;color:#ffd84d;font-size:11px;font-weight:800;letter-spacing:.22em; }
+
+.home-page .hero-premium .hero-brand-name {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+    margin: 0 0 30px;
+    font-size: clamp(38px, 3.2vw, 52px);
+    line-height: 1.18;
+    letter-spacing: -0.045em;
+}
+
+.home-page .hero-premium .hero-brand-name span {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+    white-space: nowrap;
+    font-size: inherit;
+    letter-spacing: -0.055em;
+    color: #8bdcff;
+    background: linear-gradient(95deg, #77d4ff, #8bdcff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.home-page .hero-premium .hero-manifesto { max-width:520px;margin-bottom:12px;font-size:clamp(17px,1.55vw,21px);line-height:1.45;font-weight:700; }
+.home-page .hero-premium .hero-description { max-width:505px;color:#bdcde1;font-size:15px;line-height:1.9; }
+.home-page .hero-premium .hero-buttons { margin:29px 0 28px;gap:12px; }
+.home-page .hero-premium .btn { min-height:55px;padding:0 23px;border-radius:9px;font-size:13px; }
+.home-page .hero-premium .btn-primary { color:#081b37;background:#ffd84d;box-shadow:0 13px 30px rgba(255,216,77,.17); }
+.home-page .hero-premium .btn-primary:hover { background:#ffe477; }
+.home-page .hero-premium .btn-secondary { border-color:rgba(194,221,249,.35);background:rgba(255,255,255,.055); }
+.home-page .hero-proofline { display:flex;flex-wrap:wrap;gap:19px;color:#c0d2e7;font-size:11px;font-weight:600; }
+.home-page .hero-proofline span { display:flex;align-items:center;gap:7px; }
+.home-page .hero-proofline i { color:#67cfff;font-style:normal;font-size:10px;font-weight:800; }
+.home-page .hero-premium-art { position:relative;min-width:0;height:clamp(440px,43vw,570px);isolation:isolate; }
+.home-page .hero-photo-wrap { position:absolute;inset:10px 24px 27px 0;overflow:hidden;border-radius:24px 24px 90px 24px;background:#0a2d59;box-shadow:0 35px 90px rgba(0,0,0,.34); }
+.home-page .hero-photo-wrap::before { content:"";position:absolute;z-index:2;inset:0;border:1px solid rgba(255,255,255,.22);border-radius:inherit;pointer-events:none; }
+.home-page .hero-photo-wrap img { width:100%;height:100%;display:block;object-fit:cover;object-position:66% center; }
+.home-page .hero-photo-shade { position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,26,57,.38),transparent 56%),linear-gradient(0deg,rgba(4,19,42,.72),transparent 38%); }
+.home-page .hero-photo-caption { position:absolute;left:24px;bottom:23px;display:flex;align-items:center;gap:12px;padding:13px 17px;border:1px solid rgba(255,255,255,.23);border-radius:12px;background:rgba(5,23,49,.66);backdrop-filter:blur(14px);color:#fff; }
+.home-page .caption-dot { width:9px;height:9px;flex:none;border-radius:50%;background:#ffd84d;box-shadow:0 0 0 5px rgba(255,216,77,.13); }
+.home-page .hero-photo-caption div { display:flex;flex-direction:column;gap:3px; }
+.home-page .hero-photo-caption strong { font-size:12px;letter-spacing:.01em; }
+.home-page .hero-photo-caption small { color:#c5d6e9;font-size:10px; }
+.home-page .hero-side-index { position:absolute;right:0;bottom:2px;writing-mode:vertical-rl;color:#a9c3df;font-size:9px;font-weight:800;letter-spacing:.18em; }
+.home-page .hero-side-index span { color:#ffd84d; }
+.home-page .hero-side-index b { color:#4dbce9;margin:8px 0; }
+.home-page .hero-floating-note { position:absolute;z-index:3;right:-12px;top:55px;display:flex;align-items:center;gap:11px;padding:14px 17px;border:1px solid rgba(255,255,255,.7);border-radius:13px;background:rgba(255,255,255,.96);box-shadow:0 18px 45px rgba(0,0,0,.18);color:#102a50; }
+.home-page .hero-note-icon { width:35px;height:35px;display:grid;place-items:center;border-radius:10px;background:#e7f5ff;color:#087fce;font-size:20px; }
+.home-page .hero-floating-note>span:last-child { display:flex;flex-direction:column;gap:3px; }
+.home-page .hero-floating-note strong { font-size:11px; }
+.home-page .hero-floating-note small { color:#718096;font-size:10px; }
+.home-page .hero-art-orbit { position:absolute;z-index:-1;border:1px solid rgba(94,194,255,.35);border-radius:50%;pointer-events:none; }
+.home-page .orbit-a { width:115px;height:115px;right:-22px;top:-18px; }
+.home-page .orbit-b { width:45px;height:45px;left:-19px;bottom:5px;border-color:rgba(255,216,77,.65); }
+.home-page .hero-premium-bottomline { margin-top:25px;padding-top:15px; }
+
+/* A more refined rhythm through the rest of the landing page */
+.home-page .learning-section { padding-top:100px;padding-bottom:100px; }
+.home-page .learning-card { border-radius:12px; }
+.home-page .learning-card-primary { background:linear-gradient(145deg,#0a3474,#087bc1); }
+.home-page .programmes-section { background:#f3f6fa; }
+.home-page .programme-card { border-radius:13px;box-shadow:0 5px 22px rgba(13,39,76,.025); }
+.home-page .programme-card-featured { background:linear-gradient(145deg,#071c3d,#0756a6); }
+.home-page .why-kict-card { border-radius:13px; }
+.home-page .academy-image-frame { border-radius:16px; }
+.home-page .journey-card { border-radius:13px; }
+.home-page .journey-action { border-radius:13px;background:linear-gradient(110deg,#08234a,#075bb4); }
+.home-page .main-navigation a.header-cta { border-radius:8px; }
+.home-page .site-header { box-shadow:0 4px 24px rgba(5,27,58,.045); }
+
+/* Mature visual refinements */
+.home-page .header-container {
+  width: min(1240px, calc(100% - 64px));
+  min-height: 82px;
+}
+.home-page .brand img {
+  width: 132px;
+  max-height: 64px;
+}
+.home-page .main-navigation a {
+  position: relative;
+  color: #465873;
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+.home-page .main-navigation a:not(.header-cta)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -10px;
+  height: 2px;
+  background: #0755c9;
+  transition: right .22s ease;
+}
+.home-page .main-navigation a:not(.header-cta):hover::after,
+.home-page .main-navigation a.active::after {
+  right: 0;
+}
+.home-page .main-navigation a.header-cta {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 7px;
+  padding: 0 18px;
+  box-shadow: 0 8px 22px rgba(7,85,201,.16);
+}
+.home-page .hero-premium {
+  min-height: auto;        /* was 650px */
+  padding: 20px 0 18px;    /* was 64px 0 24px */
+}
+
+.home-page .hero-premium-container {
+  width: min(1240px, calc(100% - 64px));
+}
+.home-page .hero-premium .hero-brand-name {
+  font-size: clamp(52px,5.2vw,76px);
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+.home-page .hero-premium .hero-manifesto {
+  color: #f7fbff;
+  font-size: 19px;
+  letter-spacing: -0.018em;
+}
+.home-page .hero-premium .hero-description {
+  max-width: 530px;
+  color: #bacde2;
+  font-size: 14px;
+  line-height: 1.85;
+}
+.home-page .hero-proofline {
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.12);
+}
+.home-page .hero-photo-wrap {
+  border-radius: 20px 20px 64px 20px;
+}
+.home-page .hero-photo-caption {
+  border-radius: 9px;
+}
+.home-page .learning-section,
+.home-page .programmes-section,
+.home-page .why-kict-section,
+.home-page .weekend-academy-section,
+.home-page .journey-section {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+.home-page .section-eyebrow {
+  position: relative;
+  padding-left: 23px;
+  color: #087fce;
+  font-size: 9px;
+  letter-spacing: .19em;
+}
+.home-page .section-eyebrow::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  background: #087fce;
+}
+.home-page .learning-intro h2,
+.home-page .programmes-heading h2,
+.home-page .why-kict-heading h2,
+.home-page .academy-content h2,
+.home-page .journey-heading h2 {
+  letter-spacing: -0.055em;
+}
+.home-page .learning-intro p,
+.home-page .programmes-heading > p,
+.home-page .why-kict-heading > p,
+.home-page .academy-description,
+.home-page .journey-heading > p {
+  color: #5d6d85;
+  font-size: 14px;
+  line-height: 1.85;
+}
+.home-page .learning-card {
+  border-radius: 13px;
+}
+.home-page .learning-card-primary {
+  background: linear-gradient(145deg,#092c60,#0870bb);
+}
+.home-page .programme-card {
+  border-radius: 12px;
+}
+.home-page .programme-card-featured {
+  background: linear-gradient(145deg,#071c3d,#0754a3);
+}
+.home-page .why-kict-card {
+  border-radius: 12px;
+}
+.home-page .academy-image-frame {
+  border-radius: 16px;
+}
+.home-page .journey-card {
+  border-radius: 12px;
+}
+.home-page .journey-action {
+  border-radius: 12px;
+}
+
+@media (max-width:1050px) {
+  .home-page .hero-premium-container { grid-template-columns:minmax(0,.9fr) minmax(390px,1.1fr);gap:30px; }
+  .home-page .hero-premium-art { height:450px; }
+  .home-page .hero-premium .hero-brand-name { font-size:clamp(46px,5.3vw,65px); }
+  .home-page .hero-floating-note { right:-5px; }
+}
+@media (max-width:800px) {
+  .home-page .hero-premium { min-height:0;padding:56px 0 25px; }
+  .home-page .hero-premium-container { grid-template-columns:1fr;gap:28px; }
+  .home-page .hero-premium-content { max-width:690px;padding:0; overflow: visible; }
+  .home-page .hero-premium .hero-brand-name { font-size:clamp(48px,8.5vw,70px); }
+  .home-page .hero-premium-art { height:clamp(350px,62vw,470px);margin:0 8px 0 0; }
+  .home-page .hero-photo-wrap { inset:8px 18px 22px 0; }
+  .home-page .hero-premium-bottomline { margin-top:18px; }
+}
+@media (max-width:560px) {
+  .home-page .hero-premium { padding-top:33px; }
+  .home-page .hero-premium .hero-tag { flex-wrap:wrap;font-size:9px;gap:8px; }
+  .home-page .hero-kicker { font-size:9px; }
+  .home-page .hero-premium .hero-brand-name { font-size:clamp(42px,11vw,57px); }
+  .home-page .hero-premium .hero-manifesto { font-size:17px; }
+  .home-page .hero-premium .hero-description { font-size:13px; }
+  .home-page .hero-premium .hero-buttons { display:grid;grid-template-columns:1fr; }
+  .home-page .hero-premium .btn { width:100%; }
+  .home-page .hero-proofline { gap:10px 14px;font-size:9px; }
+  .home-page .hero-premium-art { height:320px;margin:0; }
+  .home-page .hero-photo-wrap { inset:5px 11px 18px 0;border-radius:17px 17px 54px 17px; }
+  .home-page .hero-photo-wrap img { object-position:63% center; }
+  .home-page .hero-photo-caption { left:12px;bottom:12px;padding:10px 12px; }
+  .home-page .hero-photo-caption strong { font-size:10px; }
+  .home-page .hero-photo-caption small { font-size:8px; }
+  .home-page .hero-floating-note { right:-3px;top:17px;padding:9px 11px; }
+  .home-page .hero-note-icon { width:29px;height:29px; }
+  .home-page .hero-floating-note strong { font-size:9px; }
+  .home-page .hero-floating-note small { font-size:8px; }
+  .home-page .hero-side-index { right:0;font-size:7px; }
+  .home-page .hero-premium-bottomline { align-items:flex-start;font-size:7px;letter-spacing:.08em; }
+  .home-page .hero-premium-bottomline a { font-size:9px;white-space:nowrap; }
+}
+
+
+/* Improve spacing throughout the hero section */
+
+.home-page .hero-kicker {
+    margin-bottom: 20px;
+}
+
+.home-page .hero-premium .hero-manifesto {
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.home-page .hero-premium .hero-description {
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 2;
+}
+
+.home-page .hero-premium .hero-buttons {
+    margin-top: 36px;
+    margin-bottom: 28px;
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .home-page .hero-premium .hero-brand-name {
+        font-size: clamp(34px, 7vw, 48px);
+    }
+
+    .home-page .hero-premium .hero-brand-name span {
+        white-space: normal;
+    }
+}
+
+
+
+/* =========================================
+   FINAL HERO HEADING AND SPACING FIX
+   ========================================= */
+
+.home-page .hero-premium-content {
+    min-width: 0;
+    overflow: visible;
+}
+
+.home-page .hero-premium .hero-brand-name {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 27px;
+    font-size: clamp(40px, 3.4vw, 56px);
+    line-height: 1.15;
+    letter-spacing: -0.055em;
+    overflow: visible;
+}
+
+.home-page .hero-premium .hero-brand-name span {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    font-size: inherit;
+    letter-spacing: -0.055em;
+    overflow: visible;
+    color: #8bdcff;
+    background: linear-gradient(95deg, #77d4ff, #8bdcff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Better spacing between hero content */
+
+.home-page .hero-premium .hero-kicker {
+    margin-bottom: 20px;
+}
+
+.home-page .hero-premium .hero-manifesto {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.home-page .hero-premium .hero-description {
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1.9;
+}
+
+.home-page .hero-premium .hero-buttons {
+    margin-top: 34px;
+    margin-bottom: 28px;
+    gap: 16px;
+}
+
+/* Tablet adjustment */
+
+@media (max-width: 1050px) {
+    .home-page .hero-premium .hero-brand-name {
+        font-size: clamp(40px, 4.5vw, 50px);
+    }
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 800px) {
+    .home-page .hero-premium .hero-brand-name {
+        font-size: clamp(38px, 7vw, 54px);
+    }
+}
+
+@media (max-width: 560px) {
+    .home-page .hero-premium .hero-brand-name {
+        font-size: clamp(36px, 9vw, 48px);
+    }
+
+    .home-page .hero-premium .hero-brand-name span {
+        white-space: normal;
+    }
+}
+
+
+
+/* =========================================
+   KICT HERO SECTION — COLUMN REBALANCING
+   ========================================= */
+
+/* Give the text more room and move image right */
+.home-page .hero-premium-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: clamp(30px, 3vw, 45px);
+    align-items: center;
+}
+
+/* Allow heading to use the available width */
+.home-page .hero-premium-content {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+/* Keep the complete heading visible */
+.home-page .hero-premium .hero-brand-name {
+    font-size: clamp(42px, 4.1vw, 58px);
+    line-height: 1.15;
+    max-width: 100%;
+    overflow: visible;
+}
+
+.home-page .hero-premium .hero-brand-name span {
+    display: block;
+    white-space: nowrap;
+    letter-spacing: -0.055em;
+}
+
+/* Keep the photograph properly positioned */
+.home-page .hero-premium-art {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    margin-left: 0;
+}
+
+/* Tablet layout */
+@media (max-width: 1050px) and (min-width: 801px) {
+    .home-page .hero-premium-container {
+        grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+        gap: 24px;
+    }
+
+    .home-page .hero-premium .hero-brand-name {
+        font-size: clamp(38px, 4.2vw, 48px);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 800px) {
+    .home-page .hero-premium-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .home-page .hero-premium-content {
+        max-width: 100%;
+    }
+}
+
+
+
+/* Extend image horizontally without changing height */
+
+.home-page .hero-premium-art {
+    width: calc(100% + 65px);
+    margin-right: -65px;
+    height: clamp(440px, 43vw, 570px);
+}
+
+/* Preserve the existing image frame height */
+.home-page .hero-photo-wrap {
+    position: absolute;
+    inset: 10px 24px 27px 0;
+    height: auto;
+    width: auto;
+}
+
+.home-page .hero-photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile protection */
+@media (max-width: 800px) {
+    .home-page .hero-premium-art {
+        width: 100%;
+        margin-right: 0;
+    }
+}
